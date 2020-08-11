@@ -1,5 +1,5 @@
-`function grepEmailAddresses() {
-grep -E -o "\b[a-zA-Z0-9.-]+@[a-zA-Z0-9.-](+.|&#46;)[a-zA-Z0-9.-]+\b" $1
+`function grepEmailAddresses() {  
+grep -E -o "\b[a-zA-Z0-9.-]+@[a-zA-Z0-9.-](+.|&#46;)[a-zA-Z0-9.-]+\b" $1  
 }`
 
 `function grepURLs() {
