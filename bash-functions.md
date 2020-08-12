@@ -13,3 +13,8 @@ grep -E -o "\b[a-zA-Z0-9.-]+@[a-zA-Z0-9.-](+.|&#46;)[a-zA-Z0-9.-]+\b" $1
 `function convertFromHexGetEmail() {
         sed "s/<script language.*('//g" $1 | sed "s/').*$//g" | xxd -r -p | sed "s/&#46;/./g" | grep -E -o "\b[a-zA-Z0-$
 }`
+
+`get-geoiplookup-io() {
+    #do things with parameters like $1 such as
+    curl https://json.geoiplookup.io/geo/"$1"
+}`
