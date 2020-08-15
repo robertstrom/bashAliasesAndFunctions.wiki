@@ -23,3 +23,13 @@ grep -E -o "\b[a-zA-Z0-9.-]+@[a-zA-Z0-9.-](+.|&#46;)[a-zA-Z0-9.-]+\b" $1
     #do things with parameters like $1 such as
     curl https://json.geoiplookup.io/geo/"$1"
 }`
+
+`get-LinuxInstallDate() {
+    echo ""
+    echo "The lost+found install date is:"
+    ls -ld /lost+found
+    echo ""
+    echo "The /var/log/installer install date is:"
+    ls -ld /var/log/installer
+    echo ""
+}`
