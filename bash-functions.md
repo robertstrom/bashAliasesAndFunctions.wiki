@@ -33,3 +33,23 @@ grep -E -o "\b[a-zA-Z0-9.-]+@[a-zA-Z0-9.-](+.|&#46;)[a-zA-Z0-9.-]+\b" $1
     ls -ld /var/log/installer
     echo ""
 }`
+
+`mount-d-drive() {
+        sudo mount -t drvfs d: /mnt/d
+        cd /mnt/d
+}`
+
+`mount-e-drive() {
+        sudo mount -t drvfs e: /mnt/e
+        cd /mnt/e
+}`
+
+`unmount-d-drive() {
+        cd ~
+        sudo umount /mnt/d
+}`
+
+`unmount-e-drive() {
+        cd ~
+        sudo umount /mnt/e
+}`
